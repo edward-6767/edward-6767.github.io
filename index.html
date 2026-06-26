@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="曾軍郝的雙語個人電子名片與作品介紹。">
+  <title>曾軍郝 | Personal Card</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="sparkCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#home" aria-label="回到首頁">
+      <span class="brand-mark">JH</span>
+      <span data-i18n="brand">曾軍郝</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#profile" data-i18n="navProfile">介紹</a>
+      <a href="#work" data-i18n="navWork">專長</a>
+      <a href="#interests" data-i18n="navInterests">興趣</a>
+      <a href="#timeline" data-i18n="navTimeline">經歷</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="actions">
+      <button class="icon-button magnetic" id="themeToggle" type="button" aria-label="切換深淺色主題" title="切換主題">
+        <span class="sun">☀</span>
+        <span class="moon">◐</span>
+      </button>
+      <button class="lang-toggle magnetic" id="langToggle" type="button" aria-label="切換語言">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="eyebrow">互動設計師 / 前端創作者 / 數位顧問</p>
+        <h1 class="reveal">
+          <span data-i18n="heroName">曾軍郝</span>
+          <span class="hero-kicker" data-i18n="heroTitle">把品牌故事做成會呼吸的介面</span>
+        </h1>
+        <p class="hero-text reveal" data-i18n="heroText">
+          我是一位虛構但非常忙碌的跨域創作者，擅長把資料視覺、品牌策略與互動動畫融合成清楚、漂亮、記得住的網頁體驗。
+        </p>
+        <div class="hero-buttons reveal">
+          <a class="primary-button magnetic" href="#contact" data-i18n="ctaContact">聯絡我</a>
+          <a class="ghost-button magnetic" href="#work" data-i18n="ctaExplore">查看亮點</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-wrap" aria-label="曾軍郝的醜萌風格化肖像">
+          <img id="avatar" alt="曾軍郝的故意很醜醜萌風肖像">
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="scanline"></span>
+        </div>
+        <div class="floating-card stat-card">
+          <strong>128+</strong>
+          <span data-i18n="statProjects">完成專案</span>
+        </div>
+        <div class="floating-card mood-card">
+          <strong data-i18n="moodTitle">正在發光</strong>
+          <span data-i18n="moodText">可接遠端合作</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee-band" aria-label="專業關鍵字跑馬燈">
+      <div class="marquee-track">
+        <span>Creative Coding</span><span>Brand Systems</span><span>Motion UI</span><span>Data Storytelling</span>
+        <span>Creative Coding</span><span>Brand Systems</span><span>Motion UI</span><span>Data Storytelling</span>
+      </div>
+    </section>
+
+    <section class="section profile-grid" id="profile">
+      <div>
+        <p class="section-label" data-i18n="profileLabel">關於我</p>
+        <h2 data-i18n="profileTitle">用理性的架構，做感性的互動。</h2>
+      </div>
+      <div class="profile-copy">
+        <p data-i18n="profileBody">
+          曾軍郝目前居住於台北，假想服務過 SaaS、文化展演、生活品牌與教育平台。他的工作方式像一台有禮貌的煙火機：先把問題拆清楚，再讓畫面炸得恰到好處。
+        </p>
+        <div class="tag-cloud">
+          <span>UI Motion</span><span>Design Ops</span><span>WebGL</span><span>Story Deck</span><span>Prototype</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section metrics" aria-label="個人資料數據">
+      <article class="metric-card tilt">
+        <span class="metric-number" data-count="9">0</span>
+        <p data-i18n="metricYears">年數位設計經驗</p>
+      </article>
+      <article class="metric-card tilt">
+        <span class="metric-number" data-count="42">0</span>
+        <p data-i18n="metricClients">個假想品牌合作</p>
+      </article>
+      <article class="metric-card tilt">
+        <span class="metric-number" data-count="18">0</span>
+        <p data-i18n="metricTalks">場創意技術分享</p>
+      </article>
+      <article class="metric-card tilt">
+        <span class="metric-number" data-count="6">0</span>
+        <p data-i18n="metricAwards">座虛構設計獎項</p>
+      </article>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-heading">
+        <p class="section-label" data-i18n="workLabel">專長服務</p>
+        <h2 data-i18n="workTitle">把資訊、節奏與美感串成一條清楚的路。</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card tilt">
+          <span class="service-icon">✦</span>
+          <h3 data-i18n="serviceOneTitle">互動網站</h3>
+          <p data-i18n="serviceOneBody">建立有節奏的單頁網站、活動頁與產品展示，讓訪客一滑就進入狀況。</p>
+        </article>
+        <article class="service-card tilt">
+          <span class="service-icon">▣</span>
+          <h3 data-i18n="serviceTwoTitle">品牌資料視覺</h3>
+          <p data-i18n="serviceTwoBody">將複雜資料變成可掃讀、可分享、又有個性的視覺敘事。</p>
+        </article>
+        <article class="service-card tilt">
+          <span class="service-icon">◈</span>
+          <h3 data-i18n="serviceThreeTitle">前端原型</h3>
+          <p data-i18n="serviceThreeBody">用原生技術快速做出能被討論、測試與改進的高保真互動原型。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section interests" id="interests">
+      <div class="section-heading">
+        <p class="section-label" data-i18n="interestsLabel">興趣偏好</p>
+        <h2 data-i18n="interestsTitle">下班後也在收集靈感。</h2>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card tilt">
+          <span class="interest-icon">◎</span>
+          <h3 data-i18n="interestOneTitle">打籃球</h3>
+          <p data-i18n="interestOneBody">固定和朋友打半場鬥牛，喜歡快攻、外線投籃，也把球場上的節奏感帶進設計作品。</p>
+        </article>
+        <article class="interest-card tilt">
+          <span class="interest-icon">♫</span>
+          <h3 data-i18n="interestTwoTitle">電子音樂</h3>
+          <p data-i18n="interestTwoBody">偏愛合成器、環境聲與節拍實驗，常把音樂節奏轉化成介面動畫節奏。</p>
+        </article>
+        <article class="interest-card tilt">
+          <span class="interest-icon">⌘</span>
+          <h3 data-i18n="interestThreeTitle">創意編程</h3>
+          <p data-i18n="interestThreeBody">用 Canvas、Shader 與小工具練習視覺實驗，偶爾做出毫無用處但很好看的東西。</p>
+        </article>
+        <article class="interest-card tilt">
+          <span class="interest-icon">✧</span>
+          <h3 data-i18n="interestFourTitle">科幻閱讀</h3>
+          <p data-i18n="interestFourBody">收藏關於未來城市、人工智慧與太空旅行的小說，作為品牌敘事的想像燃料。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timeline" id="timeline">
+      <div class="section-heading">
+        <p class="section-label" data-i18n="timelineLabel">經歷片段</p>
+        <h2 data-i18n="timelineTitle">一段故意很精彩的虛構履歷。</h2>
+      </div>
+      <div class="timeline-list">
+        <article>
+          <time>2026</time>
+          <h3 data-i18n="timeOneTitle">自由接案 / Creative Technologist</h3>
+          <p data-i18n="timeOneBody">協助新創團隊打造互動簡報、品牌網站與資料儀表板。</p>
+        </article>
+        <article>
+          <time>2024</time>
+          <h3 data-i18n="timeTwoTitle">光譜研究室 / Design Lead</h3>
+          <p data-i18n="timeTwoBody">帶領跨職能小組建立設計系統與動態語彙。</p>
+        </article>
+        <article>
+          <time>2021</time>
+          <h3 data-i18n="timeThreeTitle">雲端行星 / Frontend Designer</h3>
+          <p data-i18n="timeThreeBody">負責會員產品的介面優化、動畫規格與可用性測試。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div>
+        <p class="section-label" data-i18n="contactLabel">聯絡我</p>
+        <h2 data-i18n="contactTitle">想做點會被記住的東西嗎？</h2>
+        <p data-i18n="contactBody">歡迎寄信、傳訊息，或在任何一個假想社群平台上找到曾軍郝。</p>
+      </div>
+      <div class="contact-panel">
+        <a class="contact-link magnetic" href="mailto:hello@junhao.fake">
+          <span>Email</span><strong>hello@junhao.fake</strong>
+        </a>
+        <a class="contact-link magnetic" href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+          <span>LinkedIn</span><strong>/in/junhao-tseng</strong>
+        </a>
+        <a class="contact-link magnetic" href="https://www.instagram.com" target="_blank" rel="noreferrer">
+          <span>Instagram</span><strong>@junhao.motion</strong>
+        </a>
+        <a class="contact-link magnetic" href="https://github.com" target="_blank" rel="noreferrer">
+          <span>GitHub</span><strong>github.com/junhao-lab</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer">© 2026 曾軍郝。此網站內容皆為展示用假資料。</span>
+  </footer>
+</body>
+</html>
